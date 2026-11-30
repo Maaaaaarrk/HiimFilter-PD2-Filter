@@ -1,5 +1,5 @@
 # Hiim Styles Side by Side
-## Last updated November 30th Season 14 - build 270
+## Last updated November 30th Season 14 - build 271
 
 The comparisons open on FilterForge's Compare page, which shows the same drops as each filter displays them in game. Change any column's filter or level there, or add more filters, and share the link.
 
