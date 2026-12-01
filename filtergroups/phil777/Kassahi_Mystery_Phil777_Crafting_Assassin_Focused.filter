@@ -9,7 +9,7 @@ ItemDisplayFilterName[]: ÿc8Extremely Strict+
 ItemDisplayFilterName[]: ÿc1High roller
 ItemDisplayFilterName[]: ÿc13 Min Mapper
 ItemDisplayFilterName[]: ÿc1No Items Out of Town
-ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated November 30th%CL%Season 14 - build 274%CL%Kassahi - Mystery - Phil777 - Assassin - Crafting -}%CONTINUE%
+ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated December 1st%CL%Season 14 - build 275%CL%Kassahi - Mystery - Phil777 - Assassin - Crafting -}%CONTINUE%
 Alias[IN_TOWN]: (MAPID=1 OR MAPID=40 OR MAPID=75 OR MAPID=103 OR MAPID=109)
 ItemDisplay[cm3 UNI !ID FILTLVL>10]: %PURPLE%«%BLACK%·%GREEN%» %BLACK%O %GOLD%Unidentified Gheeds Fortune %BLACK%O %GREEN%«%BLACK%·%PURPLE%»
 ItemDisplay[box FILTLVL=0]: %NAME%{%NAME% OFF}%CONTINUE%
@@ -271,6 +271,10 @@ ItemDisplay[rvl]: %GREEN%+ %PURPLE%Full %GREEN%+%CONTINUE%
 Alias[UNID_UNI_AMULET]: Amulet
 Alias[UNID_UNI_RING]: Ring
 Alias[GHEEDS_TOOLTIP_LINE]: S14 SCORE - PHIL777 9:10 Maaaark
+Alias[DISP_LLD_ALVL_40]: %TEAL%target alvl 40 for lld crafting%CL%%NAME%
+Alias[DISP_LLD_ALVL_41]: %TEAL%target alvl 41 for lld crafting%CL%%NAME%
+Alias[DISP_LLD_ALVL_45]: %TEAL%target alvl 45 for lld crafting%CL%%NAME%
+Alias[DISP_LLD_ALVL_51]: %TEAL%target alvl 51 for lld crafting%CL%%NAME%
 Alias[CURRENCY_TIMESTAMP]: %WHITE%HR Values Last updated Nov 30 2026
 Alias[CRAFTING_RUNES_SET]: (RUNE=3 OR RUNE=4 OR RUNE=5 OR RUNE=7 OR RUNE=8 OR RUNE=9 OR RUNE=11 OR RUNE=12 OR RUNE=15 OR RUNE=16 OR RUNE=17 OR RUNE=18)
 Alias[OHM_RUNE_VALUE]: 0.9
@@ -2892,21 +2896,21 @@ ItemDisplay[!PHIL777_STYLE jew !UNI !SET ID LVLREQ<31 $f(ROUND(PTSJEW_LLD*100/PT
 Alias[SHOPPING_ITEMS_LEFT]: %DOT-0A%%CORAL%•••%SAGE%•••%CORAL%•••     %RED%
 Alias[SHOPPING_ITEMS_RIGHT]: %CORAL%     •••%SAGE%•••%CORAL%•••%CL%%NAME%{%NAME%%CL%}
 ItemDisplay[(MAG OR RARE) SHOP CHEST CRAFTALVL>74 BUYPRICE<50001]: %SHOPPING_ITEMS_LEFT%Cheap%SHOPPING_ITEMS_RIGHT%
-ItemDisplay[MAG ILVL>50 STAT360=0 (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME% %TEAL%lld{%TEAL%target alvl 45 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 btl]: %NAME% %TEAL%lld{%TEAL%target alvl 41 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8)]: %NAME% %TEAL%lld{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 (am1 OR am5 OR am6 OR ama)]: %NAME% %TEAL%lld{%TEAL%target alvl 41 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 (ne5 OR ne4)]: %NAME% %TEAL%lld{%TEAL%target alvl 45 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME% %TEAL%lld{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[MAG ILVL>50 STAT360=0 (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME% %TEAL%lld{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[(MAG OR RARE) ILVL>50 STAT360=0 (rin OR amu)]: %NAME%{%TEAL%target alvl 51 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME%{%TEAL%target alvl 45 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 btl]: %NAME%{%TEAL%target alvl 41 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8)]: %NAME%{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (am1 OR am5 OR am6 OR ama)]: %NAME%{%TEAL%target alvl 41 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (ne5 OR ne4)]: %NAME%{%TEAL%target alvl 45 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME%{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
-ItemDisplay[RARE ILVL>50 STAT360=0 (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME%{%TEAL%target alvl 40 for lld crafting%CL%%NAME%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_45%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 btl]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_41%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_40%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (am1 OR am5 OR am6 OR ama)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_41%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (ne5 OR ne4)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_45%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_40%}%CONTINUE%
+ItemDisplay[MAG ILVL>50 STAT360=0 (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME% %TEAL%lld{%DISP_LLD_ALVL_40%}%CONTINUE%
+ItemDisplay[(MAG OR RARE) ILVL>50 STAT360=0 (rin OR amu)]: %NAME%{%DISP_LLD_ALVL_51%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME%{%DISP_LLD_ALVL_45%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 btl]: %NAME%{%DISP_LLD_ALVL_41%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8)]: %NAME%{%DISP_LLD_ALVL_40%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (am1 OR am5 OR am6 OR ama)]: %NAME%{%DISP_LLD_ALVL_41%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (ne5 OR ne4)]: %NAME%{%DISP_LLD_ALVL_45%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME%{%DISP_LLD_ALVL_40%}%CONTINUE%
+ItemDisplay[RARE ILVL>50 STAT360=0 (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME%{%DISP_LLD_ALVL_40%}%CONTINUE%
 ItemDisplay[(xvb OR zvb OR xsh OR xpk OR xh9 OR xvg) MAG SHOP STAT360=0]: %NAME% %TEAL%lld{%TEAL%lld craft%CL%%NAME%}%CONTINUE%
 ItemDisplay[!PHIL777_STYLE MAG cm1 ID LVLREQ<10 LIFE>12 (MAXDMG>0 OR MANA>0 OR STR>0 OR DEX>0 OR STAT31>0 OR STAT19>0)]: %DOT-9F%%NAME% %TEAL%lld{%TEAL%gg vlld%CL%%NAME%}
 ItemDisplay[!PHIL777_STYLE MAG cm2 ID LVLREQ<31 (FCR>3 OR IAS>4) (FRW>0 OR FHR>0 OR MANA>9 OR STR>0 OR DEX>0 OR STAT31>9 OR LIFE>14)]: %DOT-9F%%NAME% %TEAL%lld{%TEAL%gg lld%CL%%NAME%}
