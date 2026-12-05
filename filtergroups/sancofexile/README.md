@@ -1,5 +1,5 @@
 # sancofexile
-## Last updated December 1st Season 14 - build 277
+## Last updated December 5th Season 14 - build 278
 
 ## Filters
 * Standard: Sancofexile's all-in-one balanced filter. The standard recommendation for most players. [Sancofexile.filter]
