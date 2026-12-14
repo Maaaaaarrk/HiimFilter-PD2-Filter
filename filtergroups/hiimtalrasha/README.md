@@ -1,5 +1,5 @@
 # hiimtalrasha
-## Last updated December 6th Season 14 - build 280
+## Last updated December 14th Season 14 - build 280
 ## [Compare the Hiim styles side by side](../HIIM_STYLES.md)
 
 ## Filters
