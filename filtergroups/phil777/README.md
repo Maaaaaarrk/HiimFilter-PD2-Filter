@@ -1,5 +1,5 @@
 # phil777
-## Last updated December 14th Season 14 - build 282
+## Last updated December 16th Season 14 - build 283
 ## [Compare the Hiim styles side by side](../HIIM_STYLES.md)
 
 ## Filters
@@ -122,21 +122,27 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Astreon's Iron Ward (Caduceus)
 - Azurewrath (Phase Blade) — ETH
 - Basilisk's Quill (Razor Arrows)
+- Boneshade (Lich Wand) — non-ETH
+- Brimstone Rain (Shillelagh) — non-ETH
 - Crown of Ages (Corona)
 - Death Cleaver (Berserker Axe) — ETH
+- Death's Fathom (Dimensional Shard) — non-ETH
 - Death's Web (Unearthed Wand)
+- Demon Machine (Chu-Ko-Nu) — non-ETH
 - Doom's Finger (Razor Arrows)
-- Doombringer (Champion Sword) — ETH
+- Doombringer (Champion Sword)
 - Dracul's Grasp (Vampirebone Gloves)
 - Earth Shifter (Thunder Maul) — ETH
 - Ephemeral (Sacred Targe)
+- Eschuta's Temper (Eldritch Orb) — non-ETH
+- Firelizard's Talons (Feral Claws) — non-ETH
+- Gerke's Sanctuary (Pavise) — non-ETH
 - Ghostflame (Legend Spike) — non-ETH
 - Giant Skull (Bone Visage) — non-ETH
 - Gore Rider (War Boots)
 - Griffon's Eye (Diadem)
-- Guardian Angel (Templar Coat) — non-ETH
-- Halaberd's Reign (Conqueror Crown) — non-ETH
 - Herald of Zakarum (Gilded Shield)
+- Jade Talon (Wrist Sword) — non-ETH
 - Lacerator (Winged Axe) — ETH
 - Lava Gout (Battle Gauntlets) — non-ETH
 - Lidless Wall (Grim Shield) — non-ETH
@@ -148,11 +154,11 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Plague Bearer (Rune Sword) — ETH
 - Purgatory (Archon Plate) — ETH
 - Ravenlore (Sky Spirit) — non-ETH
-- Razortail (Sharkskin Belt) — non-ETH
 - Ribcracker (Quarterstaff) — ETH
 - Schaefer's Hammer (Legendary Mallet)
 - Siggard's Staunch (Colossus Girdle)
 - Silks of the Victor (Ancient Armor) — ETH
+- Skin of the Vipermagi (Serpentskin Armor) — non-ETH
 - Skull Collector (Rune Staff)
 - Skyfall (Vortex Orb)
 - Skywarden (Vortex Shield)
@@ -165,12 +171,14 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Steelrend (Ogre Gauntlets) — non-ETH
 - Stone Crusher (Legendary Mallet)
 - Stoneraven (Matriarchal Spear) — ETH
+- Stormshield (Monarch) — non-ETH
 - Stormspire (Giant Thresher) — ETH
 - Templar's Might (Sacred Armor)
 - The Cranium Basher (Thunder Maul) — ETH
-- The Grandfather (Colossus Blade)
+- The Grandfather (Colossus Blade) — ETH
 - The Reaper's Toll (Thresher) — ETH
 - Thunderstroke (Matriarchal Javelin) — ETH
+- Tomb Reaver (Cryptic Axe) — non-ETH
 - True Silver (Maiden Javelin) — ETH
 - Tyrael's Might (Sacred Armor)
 - Vampire Gaze (Grim Helm)
@@ -178,7 +186,8 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Verdungo's Hearty Cord (Mithril Coil) — ETH
 - War Traveler (Battle Boots)
 - Warshrike (Winged Knife) — ETH
-- Waterwalk (Sharkskin Boots) — ETH
+- Waterwalk (Sharkskin Boots)
+- Whispering Mirage (War Fist) — non-ETH
 - Windforce (Hydra Bow)
 - Zerae's Resolve (Matriarchal Pike) — ETH
 
@@ -189,22 +198,24 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Athena's Wrath (Battle Scythe) — ETH
 - Azurewrath (Phase Blade) — non-ETH
 - Bannerlord's Call (War Bolts)
-- Brimstone Rain (Shillelagh)
+- Brimstone Rain (Shillelagh) — ETH
 - Darkforce Spawn (Bloodlord Skull) — ETH
-- Death's Fathom (Dimensional Shard) — non-ETH
-- Demon Machine (Chu-Ko-Nu)
+- Demon Machine (Chu-Ko-Nu) — ETH
 - Denmother (Sun Spirit) — ETH
-- Doombringer (Champion Sword) — non-ETH
-- Executioner's Justice (Glorious Axe) — non-ETH
+- Dragonscale (Zakarum Shield) — non-ETH
 - Fenris (Alpha Helm) — ETH
 - Firelizard's Talons (Feral Claws) — ETH
 - Frozen Sorrow (War Bolts)
 - Gerke's Sanctuary (Pavise) — ETH
 - Ghostflame (Legend Spike) — ETH
+- Ghoulhide (Heavy Bracers) — non-ETH
 - Giant Skull (Bone Visage) — ETH
 - Goblin Toe (Light Plated Boots)
-- Halaberd's Reign (Conqueror Crown) — ETH
+- Gravepalm (Sharkskin Gloves) — non-ETH
+- Guardian Angel (Templar Coat) — non-ETH
+- Halaberd's Reign (Conqueror Crown)
 - Harlequin Crest (Shako) — non-ETH
+- Hellmouth (War Gauntlets) — non-ETH
 - Infernostride (Demonhide Boots) — ETH
 - Jalal's Mane (Totemic Mask)
 - Kira's Guardian (Tiara) — non-ETH
@@ -218,36 +229,37 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Nosferatu's Coil (Vampirefang Belt) — ETH
 - Occultist (Crusader Gauntlets) — non-ETH
 - Pus Spitter (Siege Crossbow)
-- Razortail (Sharkskin Belt) — ETH
+- Razortail (Sharkskin Belt)
 - Sacred Totem (Hellspawn Skull) — ETH
+- Sandstorm Trek (Scarabshell Boots) — ETH
+- Shadow Dancer (Myrmidon Greaves) — non-ETH
 - Shaftstop (Mesh Armor)
-- Silkweave (Mesh Boots) — ETH
+- Silkweave (Mesh Boots)
 - Skin of the Vipermagi (Serpentskin Armor) — ETH
-- Spectral Plate (Great Hauberk) — non-ETH
+- Spectral Plate (Great Hauberk)
 - Spirit Ward (Ward) — ETH
 - Stalker's Cull (Runic Talons) — ETH
 - Steel Shade (Armet) — non-ETH
 - Steelrend (Ogre Gauntlets) — ETH
+- Stoneraven (Matriarchal Spear) — non-ETH
 - Stormspire (Giant Thresher) — non-ETH
 - String of Ears (Demonhide Sash)
 - The Gavel of Pain (Martel de Fer) — ETH
+- The Reaper's Toll (Thresher) — non-ETH
 - Thunderstroke (Matriarchal Javelin) — non-ETH
-- Tomb Reaver (Cryptic Axe)
-- Toothrow (Sharktooth Armor) — non-ETH
+- Tomb Reaver (Cryptic Axe) — ETH
 - Twilight's Reflection (Hyperion) — ETH
 - Valkyrie Wing (Winged Helm)
 - Verdungo's Hearty Cord (Mithril Coil) — non-ETH
 - Warlord's Trust (Military Axe) — ETH
 - Warriv's Warder (Heater) — ETH
 - Warshrike (Winged Knife) — non-ETH
-- Waterwalk (Sharkskin Boots) — non-ETH
 - Whispering Mirage (War Fist) — ETH
-- Widowmaker (Ward Bow) — non-ETH
 - Wraithskin (Diamond Mail)
 
 ### Level 7 — adds 2-star uniques
 
-- Anvilguard Strap (Heavy Bolts)
+- Anvilguard Strap (Heavy Bolts) — ETH
 - Arkaine's Valor (Balrog Skin) — ETH
 - Arm of King Leoric (Tomb Wand) — ETH
 - Arreat's Face (Slayer Guard)
@@ -260,40 +272,40 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Blood Raven's Charge (Matriarchal Bow) — ETH
 - Bloodtree Stump (War Club) — ETH
 - Boneflame (Succubus Skull) — ETH
-- Boneshade (Lich Wand)
+- Boneshade (Lich Wand) — ETH
 - Buriza-Do Kyanon (Ballista) — ETH
 - Cerebus' Bite (Blood Spirit) — ETH
-- Chance Guards (Chain Gloves) — non-ETH
 - Crow Caw (Tigulated Mail) — ETH
-- Crown of Thieves (Grand Crown) — non-ETH
 - Cyclopean Roar (Jawbone Visor)
 - Darkforce Spawn (Bloodlord Skull) — non-ETH
 - Death Cleaver (Berserker Axe) — non-ETH
 - Death's Fathom (Dimensional Shard) — ETH
 - Demonhorn's Edge (Destroyer Helm)
-- Dragonscale (Zakarum Shield)
+- Denmother (Sun Spirit) — non-ETH
+- Dragonscale (Zakarum Shield) — ETH
 - Earth Shifter (Thunder Maul) — non-ETH
 - Ebonbane (Grand Matron Bow) — ETH
 - Embersworn (Demon Heart) — ETH
-- Eschuta's Temper (Eldritch Orb)
+- Eschuta's Temper (Eldritch Orb) — ETH
 - Flamebellow (Balrog Blade) — ETH
 - Gargoyle's Bite (Winged Harpoon)
 - Ghoulhide (Heavy Bracers) — ETH
 - Goldwrap (Heavy Belt) — ETH
-- Gravepalm (Sharkskin Gloves)
+- Gravepalm (Sharkskin Gloves) — ETH
 - Grim's Burning Dead (Grim Scythe)
 - Gut Siphon (Demon Crossbow)
 - Head Hunter's Glory (Troll Nest)
 - Heart Carver (Rondel)
 - Heavenly Garb (Light Plate) — ETH
-- Hellmouth (War Gauntlets)
+- Hellmouth (War Gauntlets) — ETH
 - Horizon's Tornado (Scourge)
 - Infernostride (Demonhide Boots) — non-ETH
 - Kira's Guardian (Tiara) — ETH
 - Leviathan (Kraken Shell) — ETH
 - Martyrdom (Overseer Skull) — ETH
-- Merman's Sprocket (Wyrmhide Boots) — ETH
+- Merman's Sprocket (Wyrmhide Boots)
 - Nosferatu's Coil (Vampirefang Belt) — non-ETH
+- Odium (Colossus Sword) — non-ETH
 - Ormus' Robes (Dusk Shroud) — ETH
 - Peasant Crown (War Hat) — ETH
 - Plague Bearer (Rune Sword) — non-ETH
@@ -302,45 +314,42 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Ravenlore (Sky Spirit) — ETH
 - Sacred Totem (Hellspawn Skull) — non-ETH
 - Sage's Defiance (Giant Conch) — ETH
-- Sandstorm Trek (Scarabshell Boots)
-- Shadow Dancer (Myrmidon Greaves)
-- Shatterhead (Heavy Bolts)
+- Sandstorm Trek (Scarabshell Boots) — non-ETH
+- Shadow Dancer (Myrmidon Greaves) — ETH
+- Shatterhead (Heavy Bolts) — ETH
 - Silks of the Victor (Ancient Armor) — non-ETH
-- Skin of the Vipermagi (Serpentskin Armor) — non-ETH
-- Skullder's Ire (Russet Armor) — ETH
-- Spectral Plate (Great Hauberk) — ETH
+- Skullder's Ire (Russet Armor)
 - Spike Thorn (Blade Barrier)
 - Stalker's Cull (Runic Talons) — non-ETH
 - Steel Pillar (War Pike) — non-ETH
 - Steel Shade (Armet) — ETH
 - Steelclash (Kite Shield)
-- Stoneraven (Matriarchal Spear) — non-ETH
 - Stormlash (Scourge)
-- Stormshield (Monarch)
+- Stormshield (Monarch) — ETH
 - Suicide Branch (Burnt Wand)
 - Swiftwind Needle (Sharp Arrows) — ETH
 - The Cranium Basher (Thunder Maul) — non-ETH
 - The Gladiator's Bane (Wire Fleece)
+- The Grandfather (Colossus Blade) — non-ETH
 - The Oculus (Swirling Crystal) — ETH
 - The Patriarch (Great Sword)
-- The Reaper's Toll (Thresher) — non-ETH
 - Thundergod's Vigor (War Belt) — non-ETH
 - Titan's Grip (Bramble Mitts) — ETH
 - Titan's Revenge (Ceremonial Javelin) — ETH
 - Tombsong (Sharp Arrows) — ETH
+- Toothrow (Sharktooth Armor) — non-ETH
 - Treads of Cthon (Chain Boots)
-- Venom Grip (Demonhide Gloves) — ETH
+- Venom Grip (Demonhide Gloves)
 - Warriv's Warder (Heater) — non-ETH
-- Whispering Mirage (War Fist) — non-ETH
-- Widowmaker (Ward Bow) — ETH
+- Widowmaker (Ward Bow)
 - Wildspeaker (Lion Helm)
 - Zerae's Resolve (Matriarchal Pike) — non-ETH
 
 ### Level 6 — adds 1-star uniques
 
+- Anvilguard Strap (Heavy Bolts) — non-ETH
 - Arioc's Needle (Hyperion Spear) — non-ETH
 - Arm of King Leoric (Tomb Wand) — non-ETH
-- Bartuc's Cut-Throat (Greater Talons) — non-ETH
 - Biggin's Bonnet (Cap)
 - Black Hades (Chaos Armor) — ETH
 - Blackoak Shield (Luna) — non-ETH
@@ -350,49 +359,40 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Boneflame (Succubus Skull) — non-ETH
 - Buriza-Do Kyanon (Ballista) — non-ETH
 - Cerebus' Bite (Blood Spirit) — non-ETH
-- Chance Guards (Chain Gloves) — ETH
+- Chance Guards (Chain Gloves)
 - Chromatic Ire (Cedar Staff) — ETH
 - Corpsemourn (Ornate Plate) — ETH
 - Crow Caw (Tigulated Mail) — non-ETH
-- Crown of Thieves (Grand Crown) — ETH
-- Denmother (Sun Spirit) — non-ETH
+- Crown of Thieves (Grand Crown)
 - Duskdeep (Full Helm)
 - Eaglehorn (Crusader Bow)
 - Ebonbane (Grand Matron Bow) — non-ETH
 - Embersworn (Demon Heart) — non-ETH
-- Executioner's Justice (Glorious Axe) — ETH
+- Executioner's Justice (Glorious Axe)
 - Fenris (Alpha Helm) — non-ETH
-- Firelizard's Talons (Feral Claws) — non-ETH
-- Flamebellow (Balrog Blade) — non-ETH
 - Frostburn (Gauntlets)
 - Frostwind (Cryptic Sword)
-- Gerke's Sanctuary (Pavise) — non-ETH
-- Ghoulhide (Heavy Bracers) — non-ETH
 - Gimmershred (Flying Axe) — non-ETH
 - Goldwrap (Heavy Belt) — non-ETH
 - Guardian Angel (Templar Coat) — ETH
 - Harlequin Crest (Shako) — ETH
 - Heavenly Garb (Light Plate) — non-ETH
 - Hellslayer (Decapitator)
-- Homunculus (Hierophant Trophy)
+- Homunculus (Hierophant Trophy) — ETH
 - Humongous (Giant Axe) — ETH
-- Jade Talon (Wrist Sword)
+- Jade Talon (Wrist Sword) — ETH
 - Leviathan (Kraken Shell) — non-ETH
 - Medusa's Gaze (Aegis) — non-ETH
-- Merman's Sprocket (Wyrmhide Boots) — non-ETH
 - Nethercrux (Ghost Wand) — ETH
-- Odium (Colossus Sword) — non-ETH
 - Ondal's Wisdom (Elder Staff)
 - Peasant Crown (War Hat) — non-ETH
-- Purgatory (Archon Plate) — non-ETH
 - Que-Hegan's Wisdom (Mage Plate) — non-ETH
 - Ribcracker (Quarterstaff) — non-ETH
 - Rockstopper (Sallet)
 - Rune Master (Ettin Axe)
 - Sage's Defiance (Giant Conch) — non-ETH
 - Shatterblade (Mithril Point) — ETH
-- Silkweave (Mesh Boots) — non-ETH
-- Skullder's Ire (Russet Armor) — non-ETH
+- Shatterhead (Heavy Bolts) — non-ETH
 - Snowclash (Battle Belt) — ETH
 - Spirit Shroud (Ghost Armor) — ETH
 - Swiftwind Needle (Sharp Arrows) — non-ETH
@@ -405,7 +405,6 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Toothrow (Sharktooth Armor) — ETH
 - Twilight's Reflection (Hyperion) — non-ETH
 - Ursa's Nightmare (Dream Spirit)
-- Venom Grip (Demonhide Gloves) — non-ETH
 - Venom Ward (Breast Plate)
 - Viperfork (Mancatcher) — ETH
 - Witchwild String (Short Siege Bow) — ETH
@@ -414,15 +413,18 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 
 ### Level 5 — adds 0-star uniques
 
+- Bartuc's Cut-Throat (Greater Talons) — non-ETH
 - Blackbog's Sharp (Cinquedeas)
 - Corpsemourn (Ornate Plate) — non-ETH
 - Endlesshail (Double Bow)
+- Flamebellow (Balrog Blade) — non-ETH
 - Giant Maimer (Colossus Voulge) — ETH
 - Gorefoot (Heavy Boots)
+- Homunculus (Hierophant Trophy) — non-ETH
 - Odium (Colossus Sword) — ETH
+- Purgatory (Archon Plate) — non-ETH
 - Radament's Sphere (Ancient Shield)
 - Swordguard (Executioner Sword) — non-ETH
-- The Gavel of Pain (Martel de Fer) — non-ETH
 - The Jade Tan Do (Kris) — ETH
 - The Oculus (Swirling Crystal) — non-ETH
 - Viperfork (Mancatcher) — non-ETH
@@ -450,6 +452,7 @@ Cumulative list of unidentified uniques visible at each filter level. Higher (st
 - Nethercrux (Ghost Wand) — non-ETH
 - Shatterblade (Mithril Point) — non-ETH
 - Spirit Shroud (Ghost Armor) — non-ETH
+- The Gavel of Pain (Martel de Fer) — non-ETH
 - The Hand of Broc (Leather Gloves)
 - The Impaler (War Spear)
 - The Jade Tan Do (Kris) — non-ETH
