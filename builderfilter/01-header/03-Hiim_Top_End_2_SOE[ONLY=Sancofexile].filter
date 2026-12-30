@@ -8,25 +8,27 @@ Alias[UBER_KEYS_RIGHT]: %RED%<  <<
 
 // Currency items
 
-// Gemcutter/Charsi/Extraction
-ItemDisplay[gcbx OR ccbx OR ooe]: %SOUNDID-1118%%PX-68%%ORANGE%• %NAME% %ORANGE%• 
-// Carto Box
-ItemDisplay[cabx]: %SOUNDID-4715%%BORDER-68%%PURPLE%%ORANGE% %NAME% %ORANGE%%PURPLE% 
+// Stacks show their size: the currency rules below end the chain before the shared quantity rule
+ItemDisplay[QTY>1 SOE_CURRENCY]: %NAME% %GRAY%x%QTY%%CONTINUE%
+
+// Orb of Extraction
+ItemDisplay[ooe]: %SOUNDID-1118%%PX-68%%ORANGE%• %NAME% %ORANGE%• 
 //Mythic Orb
-ItemDisplay[mfo]: %SOUNDID-248%%DOT-68%%PURPLE%•%ORANGE%•%CORAL%   Mythic Orb  %CORAL%%ORANGE%•%PURPLE%• 
+ItemDisplay[mfo]: %SOUNDID-248%%DOT-68%%PURPLE%•%ORANGE%•%CORAL%   %NAME%  %CORAL%%ORANGE%•%PURPLE%• 
 // Exalt Orb
-ItemDisplay[exo]: %SOUNDID-248%%DOT-68%%PURPLE%•%ORANGE%•%GREEN%   Exalt Orb   %GREEN%%ORANGE%•%PURPLE%•
+ItemDisplay[exo]: %SOUNDID-248%%DOT-68%%PURPLE%•%ORANGE%•%GREEN%   %NAME%   %GREEN%%ORANGE%•%PURPLE%•
 // Uncut Pristine Jewel
- ItemDisplay[unpj]: %DOT-68%%PURPLE%•%ORANGE%•%CORAL%   Uncut Pristine Jewel  %CORAL%%ORANGE%•%PURPLE%•
+ItemDisplay[unpj]: %DOT-68%%PURPLE%•%ORANGE%•%CORAL%   %NAME%  %CORAL%%ORANGE%•%PURPLE%•
 // Divine/Sacred Orb
 ItemDisplay[dvo OR sror]: %SOUNDID-4714%%BORDER-68%%ORANGE%%PURPLE%•%RED%•%YELLOW%•%GREEN%•   %NAME%   %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE% 
-// Chisel Avarice/Procurement
-ItemDisplay[ccsa]: %MAP-68%%GOLD%Chisel-Averice
-ItemDisplay[ccpr]: %SOUNDID-4715%%MAP-68%%PURPLE%•%GREEN%• %GOLD%Chisel-Procurement %GREEN%•%PURPLE%•  
+// Cartographer's Chisels (Avarice / Procurement / basic; magic and rare maps only since SoE 14.0)
+ItemDisplay[ccsa]: %MAP-68%%GOLD%Chisel of Avarice
+ItemDisplay[ccpr]: %SOUNDID-4715%%MAP-68%%PURPLE%•%GREEN%• %GOLD%Chisel of Procurement %GREEN%•%PURPLE%•  
+ItemDisplay[ccsl]: %MAP-68%%GOLD%%NAME%
 // Terror of Opulence/Ethereal/Resplendence/Absolute
 ItemDisplay[troo OR troe OR tror OR troa]: %SOUNDID-4715%%BORDER-68%%PURPLE% %NAME% %PURPLE% 
-//Glyph of Nemesis/Corruption/Adverseries/Moo/Lineage
-ItemDisplay[scnm OR sccn OR scas OR scmo OR schr]: %SOUNDID-4715%%BORDER-68%%PURPLE% %NAME% %PURPLE% 
+//Glyph of Nemeses/Corruption/Adversaries
+ItemDisplay[scnm OR sccn OR scas]: %SOUNDID-4715%%BORDER-68%%PURPLE% %NAME% %PURPLE% 
 //Cinder Soul
 ItemDisplay[hfcr]: %BORDER-68%%ORANGE%  %NAME% x%QTY% %ORANGE% 
 //Cinder Cluster
@@ -35,239 +37,136 @@ ItemDisplay[hfmx]: %SOUNDID-4715%%BORDER-68%%ORANGE%  %NAME%  %ORANGE%
 // Ornate Charms - Magic Unid
 ItemDisplay[MAG !ID cm4]: %BLUE% %NAME% %BLUE%
 
-// Ornate Charms - Unique Unid
-ItemDisplay[UNI !ID cm4]: %GOLD%••• %NAME% ••• %GOLD%
+// Mythical jewels ---------------------------------------------------------
+// SoE 14.0 replaced the Mythic Jewel (mjw) with four bases, MYTH_JEWEL in 02-alias/03-alias-sancofexile:
+// Mythical Pyrope mywp (defence), Zircon mywz (caster), Nephrite mywn (attack) and Onyx mywd
+// (every affix pool; cube only: 3 magic or rare Pyrope + Zircon + Nephrite). The unique names per
+// base come from MYTH_UNI_* aliases (02-alias/03-alias-sancofexile-names), empty in Mystery.
 
-// Mythic jewel ---------------------------------------------------------
+// Unidentified uniques
+ItemDisplay[mywd UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%SUPER %PURPLE%•%RED%•%YELLOW%•%GREEN%•  %GOLD%%NAME%%MYTH_UNI_ONYX%  %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%RARE
+ItemDisplay[mywp UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%SUPER %PURPLE%•%RED%•%YELLOW%•%GREEN%•  %GOLD%%NAME%%MYTH_UNI_PYROPE%  %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%RARE
+ItemDisplay[mywz UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%SUPER %PURPLE%•%RED%•%YELLOW%•%GREEN%•  %GOLD%%NAME%%MYTH_UNI_ZIRCON%  %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%RARE
+ItemDisplay[mywn UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%SUPER %PURPLE%•%RED%•%YELLOW%•%GREEN%•  %GOLD%%NAME%%MYTH_UNI_NEPHRITE%  %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%RARE
 
-ItemDisplay[mjw MAG !ID ALVL>90]: %SOUNDID-248%%GOLD%••%BLUE% %NAME% hi alvl:%ALVL%%GOLD%••
-ItemDisplay[mjw MAG !ID]: %NAME% alvl:%ALVL%
-ItemDisplay[mjw RARE !ID ALVL>90]: %DOT-A8%%SOUNDID-248%%ORANGE%•• hi alvl %ALVL%%YELLOW% %NAME% %ORANGE%••
-ItemDisplay[mjw RARE !ID]: %NAME% alvl %ALVL%
-ItemDisplay[mjw UNI]: %NAME%
-
-
-// Display Rolls In Name
-ItemDisplay[mjw ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: {%NAME%}%CONTINUE%
-
-// - req STAT91
-ItemDisplay[mjw STAT91<0]: %SAGE%-Req %NAME%%CONTINUE%{%NAME%}
-
-// IAS
-ItemDisplay[mjw IAS>0]: %GOLD%IAS %NAME%%CONTINUE%{%NAME%}
-
-// FCR
-ItemDisplay[mjw STAT105>0]: %GOLD%%STAT105%FCR%NAME%%CONTINUE%{%NAME%}
-
-// MAX MANA %
-ItemDisplay[mjw STAT77>0]: %BLUE%%STAT77%%Mana %NAME%%CONTINUE%{%NAME%}
-
-// Energy 
-ItemDisplay[mjw STAT1>0]: %BLUE%+%STAT1% Energy %NAME%%CONTINUE%{%NAME%}
-
-// Open Wounds
-ItemDisplay[mjw !UNI STAT501>0]: %RED%+%STAT501% OW %NAME%%CONTINUE%{%NAME%}
-
-// ED
-ItemDisplay[mjw EDAM>0]: %GREEN%%EDAM%%ED %NAME%%CONTINUE%{%NAME%}
-
-// Max Dmg
-ItemDisplay[mjw STAT24>0 !(STAT23>0)]: %RED%%STAT24% MaxDMG %NAME%%CONTINUE%{%NAME%}
-
-// Min Dmg
-ItemDisplay[mjw STAT23>0 !(STAT24>0)]: %BLUE%%STAT23% MinDMG %NAME%%CONTINUE%{%NAME%}
-
-// Dmg Range
-ItemDisplay[mjw STAT23>0 STAT24>0]: %RED%+(%STAT23%-%STAT24%)DMG %NAME%%CONTINUE%{%NAME%}
-
-// FHR
-ItemDisplay[mjw FHR>0]: %GOLD%FHR %NAME%%CONTINUE%{%NAME%}
-
-// REPLIFE
-ItemDisplay[mjw (REPLIFE>2)]: %RED%%REPLIFE%rep %NAME%%CONTINUE%
-
-// Mana
-ItemDisplay[mjw (MANA>30)]: %BLUE%%MANA%mana %NAME%%CONTINUE%
-
-// STATS
-ItemDisplay[mjw (STR+DEX>9)]: Stat %NAME%%CONTINUE%
-ItemDisplay[mjw (STR+DEX>15)]: Fat%NAME%%CONTINUE%
-ItemDisplay[mjw (STR+DEX>9)]: %LIGHT_GRAY%%NAME%%CONTINUE%
-
-// Life After Kill
-ItemDisplay[mjw !UNI !SET STAT86>0]: %RED%%STAT86% LAEK %NAME%%CONTINUE%{%NAME%}
-
-// Mana After Kill
-ItemDisplay[mjw !UNI !SET STAT138>0]: %BLUE%%STAT138% MAEK %NAME%%CONTINUE%{%NAME%}
-
-// All RES
-ItemDisplay[mjw !UNI !SET RES>0]: %PURPLE%%RES%% ALL Res %NAME%%CONTINUE%{%NAME%}
-
-ItemDisplay[mjw MAG !ID ALVL>90]: %SOUNDID-248%%GOLD%••%BLUE% %NAME% hi alvl:%ALVL%%GOLD%••
-ItemDisplay[mjw MAG !ID]: %NAME% alvl:%ALVL%
-ItemDisplay[mjw RARE !ID ALVL>90]: %DOT-A8%%SOUNDID-248%%ORANGE%•• hi alvl %ALVL%%YELLOW% %NAME% %ORANGE%••
-ItemDisplay[mjw RARE !ID]: %NAME% alvl %ALVL%
+// Unidentified magic / rare (Onyx gets the high-affix sound at any level)
+ItemDisplay[mywd MAG !ID]: %SOUNDID-248%%GOLD%••%BLUE% %NAME% alvl:%ALVL%%GOLD%••{%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with an Orb of Alchemy.%NL%}
+ItemDisplay[mywd RARE !ID]: %DOT-A8%%SOUNDID-248%%ORANGE%•• alvl %ALVL%%YELLOW% %NAME% %ORANGE%••
+ItemDisplay[MYTH_JEWEL MAG !ID ALVL>90]: %SOUNDID-248%%GOLD%••%BLUE% %NAME% hi alvl:%ALVL%%GOLD%••{%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with an Orb of Alchemy.%NL%}
+ItemDisplay[MYTH_JEWEL MAG !ID]: %NAME% alvl:%ALVL%{%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with an Orb of Alchemy.%NL%}
+ItemDisplay[MYTH_JEWEL RARE !ID ALVL>90]: %DOT-A8%%SOUNDID-248%%ORANGE%•• hi alvl %ALVL%%YELLOW% %NAME% %ORANGE%••
+ItemDisplay[MYTH_JEWEL RARE !ID]: %NAME% alvl %ALVL%
+ItemDisplay[MYTH_JEWEL UNI]: %NAME%
 
 // Display Rolls In Name
-ItemDisplay[mjw ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: {%NAME%}%CONTINUE%
+ItemDisplay[MYTH_JEWEL ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: {%NAME%}%CONTINUE%
 
 // - req STAT91
-ItemDisplay[mjw STAT91<0]: %SAGE%-Req %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT91<0]: %SAGE%-Req %NAME%%CONTINUE%{%NAME%}
 
 // IAS
-ItemDisplay[mjw IAS>0]: %GOLD%IAS %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL IAS>0]: %GOLD%IAS %NAME%%CONTINUE%{%NAME%}
 
 // FCR
-ItemDisplay[mjw STAT105>0]: %GOLD%%STAT105%%FCR %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT105>0]: %GOLD%%STAT105% FCR %NAME%%CONTINUE%{%NAME%}
 
 // MAX MANA %
-ItemDisplay[mjw STAT77>0]: %BLUE%%STAT77%%Mana %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT77>0]: %BLUE%%STAT77%%Mana %NAME%%CONTINUE%{%NAME%}
 
 // Energy 
-ItemDisplay[mjw STAT1>0]: %BLUE%+%STAT1% Energy %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT1>0]: %BLUE%+%STAT1% Energy %NAME%%CONTINUE%{%NAME%}
 
 // Open Wounds
-ItemDisplay[mjw !UNI STAT501>0]: %RED%+%STAT501% OW %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL !UNI STAT501>0]: %RED%+%STAT501% OW %NAME%%CONTINUE%{%NAME%}
 
 // ED
-ItemDisplay[mjw EDAM>0]: %GREEN%%EDAM%%ED %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL EDAM>0]: %GREEN%%EDAM%%ED %NAME%%CONTINUE%{%NAME%}
 
 // Max Dmg
-ItemDisplay[mjw STAT24>0 !(STAT23>0)]: %RED%%STAT24% MaxDMG %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT24>0 !(STAT23>0)]: %RED%%STAT24% MaxDMG %NAME%%CONTINUE%{%NAME%}
 
 // Min Dmg
-ItemDisplay[mjw STAT23>0 !(STAT24>0)]: %BLUE%%STAT23% MinDMG %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT23>0 !(STAT24>0)]: %BLUE%%STAT23% MinDMG %NAME%%CONTINUE%{%NAME%}
 
 // Dmg Range
-ItemDisplay[mjw STAT23>0 STAT24>0]: %RED%+(%STAT23%-%STAT24%)DMG %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL STAT23>0 STAT24>0]: %RED%+(%STAT23%-%STAT24%)DMG %NAME%%CONTINUE%{%NAME%}
 
 // FHR
-ItemDisplay[mjw FHR>0]: %GOLD%%FHR%%FHR %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL FHR>0]: %GOLD%FHR %NAME%%CONTINUE%{%NAME%}
 
 // REPLIFE
-ItemDisplay[mjw (REPLIFE>2)]: %RED%%REPLIFE%rep %NAME%%CONTINUE%
+ItemDisplay[MYTH_JEWEL (REPLIFE>2)]: %RED%%REPLIFE%rep %NAME%%CONTINUE%
 
 // Mana
-ItemDisplay[mjw (MANA>30)]: %BLUE%%MANA%mana %NAME%%CONTINUE%
+ItemDisplay[MYTH_JEWEL (MANA>30)]: %BLUE%%MANA%mana %NAME%%CONTINUE%
 
 // STATS
-ItemDisplay[mjw (STR+DEX>14)]: Stat %NAME%%CONTINUE%
-ItemDisplay[mjw (STR+DEX>28)]: Fat%NAME%%CONTINUE%
-ItemDisplay[mjw (STR+DEX>14)]: %LIGHT_GRAY%%NAME%%CONTINUE%
+ItemDisplay[MYTH_JEWEL (STR+DEX>14)]: Stat %NAME%%CONTINUE%
+ItemDisplay[MYTH_JEWEL (STR+DEX>28)]: Fat%NAME%%CONTINUE%
+ItemDisplay[MYTH_JEWEL (STR+DEX>14)]: %LIGHT_GRAY%%NAME%%CONTINUE%
 
 // Life After Kill
-ItemDisplay[mjw !UNI !SET STAT86>0]: %RED%%STAT86% LAEK %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL !UNI !SET STAT86>0]: %RED%%STAT86% LAEK %NAME%%CONTINUE%{%NAME%}
 
 // Mana After Kill
-ItemDisplay[mjw !UNI !SET STAT138>0]: %BLUE%%STAT138% MAEK %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL !UNI !SET STAT138>0]: %BLUE%%STAT138% MAEK %NAME%%CONTINUE%{%NAME%}
 
 // All RES
-ItemDisplay[mjw !UNI !SET RES>0]: %PURPLE%%RES%% ALL Res %NAME%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL !UNI !SET RES>0]: %PURPLE%%RES%% ALL Res %NAME%%CONTINUE%{%NAME%}
 
 // Pierce
-ItemDisplay[mjw !UNI STAT156>0]: %TEAL%%STAT156%Pierce %NAME%%CONTINUE%{%NAME%}
-
+ItemDisplay[MYTH_JEWEL !UNI STAT156>0]: %TEAL%%STAT156%Pierce %NAME%%CONTINUE%{%NAME%}
 
 // Top line formatting
-ItemDisplay[mjw ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: %DOT-50%%NAME%%CL%%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: %DOT-50%%NAME%%CL%%CONTINUE%{%NAME%}
 
 // BIG Mythic Jewel callouts
-ItemDisplay[mjw FHR>7 STAT91<0 RES>15]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (FHR>7 OR STAT91<0) RES>19]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (FHR>7 OR STAT91<0) (FRES+CRES+LRES+PRES>80) RES=0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (RES>19 OR STAT91<0 OR FHR>7) (STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (STR+DEX>15) (FHR>7 OR STAT91<0 OR REPLIFE>9 OR STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw STAT86>5 STAT138>5]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>44 (STAT121>44 OR STAT122>44)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM+STAT121+STAT122>100]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>45 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>25)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>38 EDAM<48 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>54)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>12 EDAM<40 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>73)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>37 STAT501>0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>100)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>45 IAS>15]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw RES>18 IAS>15]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>32 STAT77>6 (STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>37 STAT77>7]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>34 STAT1>15]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw STAT77>5 (STAT105>4 OR MANA>37 OR STAT1>15)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL FHR>7 STAT91<0 RES>15]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL (FHR>7 OR STAT91<0) RES>19]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL (FHR>7 OR STAT91<0) (FRES+CRES+LRES+PRES>80) RES=0]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL (RES>19 OR STAT91<0 OR FHR>7) (STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL (STR+DEX>15) (FHR>7 OR STAT91<0 OR REPLIFE>9 OR STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL STAT86>5 STAT138>5]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>44 (STAT121>44 OR STAT122>44)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM+STAT121+STAT122>100]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>45 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>25)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>38 EDAM<48 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>54)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>12 EDAM<40 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>73)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>37 STAT501>0]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>100)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL EDAM>45 IAS>15]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL RES>18 IAS>15]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL MANA>32 STAT77>6 (STAT86>5 OR STAT138>5)]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL MANA>37 STAT77>7]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL MANA>34 STAT1>15]: %NAME%%PURPLE%BIG %CONTINUE%
+ItemDisplay[MYTH_JEWEL STAT77>5 (STAT105>4 OR MANA>37 OR STAT1>15)]: %NAME%%PURPLE%BIG %CONTINUE%
 
 
 // Mythic Jewel name formatting
 
-ItemDisplay[mjw MAG ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%BLUE%Mythic Jewel%CONTINUE%{%NAME%}
-ItemDisplay[mjw RARE ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%YELLOW%Mythic Jewel%CONTINUE%{%NAME%}
-ItemDisplay[mjw CRAFT ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%ORANGE%Mythic Jewel%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL MAG ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%BLUE%Mythic Jewel%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL RARE ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%YELLOW%Mythic Jewel%CONTINUE%{%NAME%}
+ItemDisplay[MYTH_JEWEL CRAFT ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%ORANGE%Mythic Jewel%CONTINUE%{%NAME%}
 
-ItemDisplay[mjw MAG ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%BLUE%%NAME% 
-ItemDisplay[mjw RARE ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%YELLOW%%NAME%{%NL%%TAN%Reroll with 3 P.Gems} 
+ItemDisplay[MYTH_JEWEL MAG ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%BLUE%%NAME% 
+ItemDisplay[MYTH_JEWEL RARE ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%YELLOW%%NAME%{%NL%%TAN%Reroll with a Chaos Orb} 
 
-ItemDisplay[mjw MAG]: alvl:%ALVL%%CL%%NAME% {%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with Jeweller's Prism from Anya.%NL%}
-ItemDisplay[mjw RARE]: alvl:%ALVL%%CL%%NAME% 
+ItemDisplay[MYTH_JEWEL MAG]: alvl:%ALVL%%CL%%NAME% {%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with an Orb of Alchemy, or reroll with 3 Perfect Gems.%NL%}
+ItemDisplay[MYTH_JEWEL RARE]: alvl:%ALVL%%CL%%NAME% 
 
+// SoE Infernal maps im01-im09: see 05-utility/05-Maps-3b-Infernal[ONLY=Sancofexile].
 
-
-
-// Top line formatting
-ItemDisplay[mjw ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]: %DOT-50%%NAME%%CL%%CONTINUE%{%NAME%}
-
-// BIG Mythic Jewel callouts
-ItemDisplay[mjw FHR>0 STAT91<0 RES>0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (FHR>0 OR STAT91<0) RES>14]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (FHR>0 OR STAT91<0) (FRES+CRES+LRES+PRES>25) RES=0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (RES>14 OR STAT91<0 OR FHR>0) (STAT86>2 OR STAT138>2)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (STR+DEX>15) (FHR>0 OR STAT91<0 OR REPLIFE>4 OR STAT86>2 OR STAT138>2)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw STAT86>3 STAT138>3]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>44 (STAT121>44 OR STAT122>44)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM+STAT121+STAT122>100]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>45 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>25)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>39 EDAM<48 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>38)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>12 EDAM<40 (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>57)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>37 STAT501>0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw (MINDMG+MINDMG+MINDMG+MAXDMG+MAXDMG>100)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw EDAM>45 IAS>0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw RES>9 IAS>0]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>32 STAT77>6 (STAT86>2 OR STAT138>2)]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>37 STAT77>7]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw MANA>34 STAT1>15]: %NAME%%PURPLE%BIG %CONTINUE%
-ItemDisplay[mjw STAT77>5 (STAT105>3 OR MANA>37 OR STAT1>15)]: %NAME%%PURPLE%BIG %CONTINUE%
-
-
-// Mythic Jewel name formatting
-
-ItemDisplay[mjw MAG ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%BLUE%%CL%Mythic Jewel%CONTINUE%{%NAME%}
-ItemDisplay[mjw RARE ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%YELLOW%%CL%Mythic Jewel%CONTINUE%{%NAME%}
-ItemDisplay[mjw CRAFT ID (STAT105>0 OR STAT91<0 OR STAT501>0 OR RES>0 OR FHR>0 OR STAT86>0 OR STAT138>0 OR IAS>0 OR EDAM>0 OR MINDMG>0 OR MAXDMG>0 OR MANA>14 OR REPLIFE>2 OR STR+DEX>9 OR STAT77>0 OR STAT1>0)]:%NAME%%ORANGE%%CL%Mythic Jewel%CONTINUE%{%NAME%}
-
-ItemDisplay[mjw MAG ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%BLUE%%NAME% 
-ItemDisplay[mjw RARE ALVL>90]:%RED%hi affix rolls alvl:%ALVL%%CL%%YELLOW%%NAME%{%NL%%TAN%Reroll with 3 P.Gems} 
-
-ItemDisplay[mjw MAG]: alvl:%ALVL%%CL%%NAME% {%NL%%TAN%Note: %WHITE%Upgrade to %YELLOW%rare %WHITE%with Jeweller's Prism from Anya.%NL%}
-ItemDisplay[mjw RARE]: alvl:%ALVL%%CL%%NAME% 
-
-
-
-// SOE Infernal Maps [tmXi] ----------------------------------------------------------
-
-ItemDisplay[tm1i]: %RED%%NAME%{%CL%%RED%F 120% %YELLOW%L 80% %BLUE% C 75%%CL%%GRAY%Ph 50% %ORANGE%M 50% %DARK_GREEN%P 120%%CL%%NAME%} //Phlegethon
-ItemDisplay[tm2i]: %RED%%NAME%{%CL%%RED%F 75% %YELLOW%L 75% %BLUE% C 75%%CL%%GRAY%Ph 115% %ORANGE%M 75% %DARK_GREEN%P 120%%CL%%NAME%} //Throne of insanity
-ItemDisplay[tm3i]: %RED%%NAME%{%CL%%RED%F 65% %YELLOW%L 65% %BLUE% C 65%%CL%%GRAY%Ph 50% %ORANGE%M 33% %DARK_GREEN%P 65%%CL%%NAME%} //Blood Moon
-ItemDisplay[tm4i]: %RED%%NAME%{%CL%%RED%F 75% %YELLOW%L 75% %BLUE% C 120%%CL%%GRAY%Ph 50% %ORANGE%M 105% %DARK_GREEN%P 80%%CL%%NAME%} //Pandemonium Citadel
-ItemDisplay[tm5i]: %RED%%NAME%{%CL%%RED%F 120% %YELLOW%L 75% %BLUE% C 75%%CL%%GRAY%Ph 115% %ORANGE%M 50% %DARK_GREEN%P 75%%CL%%NAME%} //Kehjistan Marketplace
-ItemDisplay[tm6i]: %RED%%NAME%{%CL%%RED%F 120% %YELLOW%L 75% %BLUE% C 80%%CL%%GRAY%Ph 115% %ORANGE%M 55% %DARK_GREEN%P 75%%CL%%NAME%} //Canyon Of Sescheron
-ItemDisplay[tm7i]: %RED%%NAME%{%CL%%RED%F 75% %YELLOW%L 120% %BLUE% C 75%%CL%%GRAY%Ph 60% %ORANGE%M 105% %DARK_GREEN%P 75%%CL%%NAME%} //Sanatorium 
-ItemDisplay[tm8i]: %RED%%NAME%{%CL%%RED%F 75% %YELLOW%L 75% %BLUE% C 75%%CL%%GRAY%Ph 60% %ORANGE%M 105% %DARK_GREEN%P 120%%CL%%NAME%} //Ruined Cistern
-ItemDisplay[tm9i]: %RED%%NAME%{%CL%%RED%F 120% %YELLOW%L 75% %BLUE% C 130%%CL%%GRAY%Ph 50% %ORANGE%M 50% %DARK_GREEN%P 75%%CL%%NAME%} //Ashen Plains
+// Glove runeword bases (SoE 14.0: gloves take 1/2/3 sockets). Six of the seven glove runewords
+// need 3 sockets, Hope needs 2.
+ItemDisplay[GLOVES NMAG !INF !RW ELT SOCK=3 FILTLVL<7]: %MAP-86%%SAGE%%NAME% %GRAY%[3 RW]{%TAN%Runeword base%WHITE%: Spite, Supremacy, Lethality, Agony, Attrition, Cataclysm%CL%%NAME%}
+ItemDisplay[GLOVES NMAG !INF !RW SOCK=2 FILTLVL<5]: %SAGE%%NAME% %GRAY%[2 RW]{%TAN%Runeword base%WHITE%: Hope%CL%%NAME%}
 
 // New unique items
 
-ItemDisplay[cm1 UNI !ID (MAPID=188 OR MAPID=189)]: %UBER_KEYS_LEFT%%GOLD% Voices %UBER_KEYS_RIGHT% //Voices
+// Voices: a unique jewel since SoE 14.0 (2, 3 and 4 sockets), dropping from Lucion
+ItemDisplay[jew UNI !ID (MAPID=188 OR MAPID=189)]: %UBER_KEYS_LEFT%%GOLD% Voices %UBER_KEYS_RIGHT% //Voices
  
 ItemDisplay[mgb UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%MAGE %PURPLE%•%RED%•%YELLOW%•%GREEN%•     %GOLD%%NAME%     %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%BLOOD?
- 
-ItemDisplay[mgb UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%MAGE %PURPLE%•%RED%•%YELLOW%•%GREEN%•     %GOLD%%NAME%     %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%BLOOD?
- 
-ItemDisplay[mjw UNI !ID]: %SOUNDID-34%%BORDER-68%%ORANGE%SUPER %PURPLE%•%RED%•%YELLOW%•%GREEN%•  %GOLD%%NAME%  %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%RARE
  
 //Unique regular jewels
 ItemDisplay[jew UNI !ID]: %SOUNDID-621%%BORDER-68%%ORANGE% %PURPLE%•%RED%•%YELLOW%•%GREEN%•     %NAME%     %GREEN%•%YELLOW%•%RED%•%PURPLE%• %ORANGE%
@@ -627,26 +526,26 @@ ItemDisplay[uld (!INF NMAG OR (!ID (MAG OR RARE)))]: %PX-9F%%TEAL% %NAME% {%GOLD
 
 
 // New unique bases
-ItemDisplay[(smer OR uts OR uuc OR utbe OR tro3) UNI !ID]: %MAP-4A%%BORDER-9B%%GOLD%••• %NAME% •••{%NAME%}
+ItemDisplay[(smer OR uts OR uuc OR utbe OR tro3 OR tro2) UNI !ID]: %MAP-4A%%BORDER-9B%%GOLD%••• %NAME% •••{%NAME%}
 // Hatred Orbs
 ItemDisplay[(hor1 OR hor2 OR hor3 OR hor4 OR hor5 OR hor6)]: %MAP-4A%%BORDER-68%%RED%•%PURPLE%•%ORANGE% Hatred Orb: %NAME% %ORANGE%•%PURPLE%•%RED%•{%NAME%}
 // New SoE currency and materials
 // Chaos Orb
-ItemDisplay[csor]: %MAP-4A%%BORDER-68%%ORANGE%• Chaos Orb •{%NAME%}
+ItemDisplay[csor]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
 // Eternal Orb
-ItemDisplay[etor]: %MAP-4A%%BORDER-68%%ORANGE%• Eternal Orb •{%NAME%}
+ItemDisplay[etor]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
 // Orb of Alchemy
-ItemDisplay[ooal]: %MAP-4A%%BORDER-68%%ORANGE%• Orb of Alchemy •{%NAME%}
+ItemDisplay[ooal]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
 // Orb of Horizons
-ItemDisplay[oroh]: %MAP-4A%%BORDER-68%%ORANGE%• Orb of Horizons •{%NAME%}
+ItemDisplay[oroh]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
 // Ascendancy items
 ItemDisplay[(ascc OR assc)]: %MAP-0A%%BORDER-9B%%PURPLE%Ascendancy: %NAME%{%NAME%}
 // T0 Fate Cards
 ItemDisplay[(fa01 OR fa02 OR fa03 OR fa04 OR fa05 OR fa06 OR fa07 OR fa08 OR fa09 OR fa10 OR fa11 OR fa12)]: %MAP-4A%%BORDER-9B%%GOLD%[T0 Fate] %NAME%{%NAME%}
 // T1 Fate Cards
-ItemDisplay[(fa13 OR fa14 OR fa15 OR fa16 OR fa17 OR fa18 OR fa19 OR fa20 OR fa21)]: %MAP-4A%%BORDER-68%%PURPLE%[T1 Fate] %NAME%{%NAME%}
+ItemDisplay[(fa13 OR fa14 OR fa15 OR fa16 OR fa17 OR fa18 OR fa19 OR fa20 OR fa21 OR fa25)]: %MAP-4A%%BORDER-68%%PURPLE%[T1 Fate] %NAME%{%NAME%}
 // T2 Fate Cards
-ItemDisplay[(fa22 OR fa23 OR fa24 OR fa25 OR fa26 OR fa27 OR fa28 OR fa29 OR fa30 OR fa31)]: %MAP-4A%%BORDER-68%%CORAL%[T2 Fate] %NAME%{%NAME%}
+ItemDisplay[(fa22 OR fa23 OR fa24 OR fa26 OR fa27 OR fa28 OR fa29 OR fa30 OR fa31)]: %MAP-4A%%BORDER-68%%CORAL%[T2 Fate] %NAME%{%NAME%}
 // T3 Fate Cards
 ItemDisplay[(fa32 OR fa33 OR fa34 OR fa35 OR fa36 OR fa37 OR fa38 OR fa39 OR fa40 OR fa41 OR fa42 OR fa43 OR fa44 OR fa45 OR fa46 OR fa47 OR fa48 OR fa49 OR fa50 OR fa51 OR fa52 OR fa53 OR fa54)]: %MAP-4A%%DOT-68%%BLUE%[T3 Fate] %NAME%{%NAME%}
 // T4 Fate Cards
@@ -654,11 +553,38 @@ ItemDisplay[(fa55 OR fa56 OR fa57 OR fa58)]: %MAP-4A%%DOT-68%%GREEN%[T4 Fate] %N
 // T5 Fate Cards
 ItemDisplay[(fa59 OR fa60 OR fa61 OR fa62 OR fa63)]: %MAP-4A%%DOT-68%%TAN%[T5 Fate] %NAME%{%NAME%}
 // Base Essences and Essence of Insanity
-ItemDisplay[(es01 OR es16 OR es59 OR es25 OR es32 OR es10 OR es13 OR es50 OR es19 OR es22 OR es41 OR es07 OR es38 OR es56 OR es35 OR es44 OR es04 OR es47 OR es28 OR es53 OR es31)]: %MAP-4A%%DOT-68%%TEAL%[Essence] %NAME%{%NAME%}
+ItemDisplay[(es01 OR es16 OR es59 OR es25 OR es32 OR es10 OR es13 OR es50 OR es19 OR es22 OR es41 OR es07 OR es38 OR es56 OR es35 OR es44 OR es04 OR es47 OR es28 OR es53)]: %MAP-4A%%DOT-68%%TEAL%[Essence] %NAME%{%NAME%}
 // Greater Essences
 ItemDisplay[(es02 OR es17 OR es60 OR es26 OR es33 OR es11 OR es14 OR es51 OR es20 OR es23 OR es42 OR es08 OR es39 OR es57 OR es36 OR es45 OR es05 OR es48 OR es29 OR es54)]: %MAP-4A%%BORDER-68%%PURPLE%[Greater Essence] %NAME%{%NAME%}
 // Perfect Essences
 ItemDisplay[(es03 OR es18 OR es61 OR es27 OR es34 OR es12 OR es15 OR es52 OR es21 OR es24 OR es43 OR es09 OR es40 OR es58 OR es37 OR es46 OR es06 OR es49 OR es30 OR es55)]: %MAP-4A%%BORDER-9B%%GOLD%[Perfect Essence] %NAME%{%NAME%}
+// Essence of Insanity / Hysteria (Perfect Essence + WSS), above the Perfect Essences
+ItemDisplay[(es31 OR es62)]: %SOUNDID-4715%%MAP-4A%%BORDER-9B%%RED%[Top Essence] %NAME%{%NAME%}
+
+// Liquid Emotions (SoE 14.0): anoint rings and amulets; 3 of a tier make 1 of the next
+ItemDisplay[(le11 OR le12 OR le13)]: %SOUNDID-4714%%MAP-4A%%BORDER-9B%%GOLD%[Potent Emotion] %NAME%{%NAME%}
+ItemDisplay[(le08 OR le09 OR le10)]: %MAP-4A%%BORDER-68%%PURPLE%[Concentrated Emotion] %NAME%{%NAME%}
+ItemDisplay[(le04 OR le05 OR le06 OR le07)]: %MAP-4A%%DOT-68%%CORAL%[Emotion] %NAME%{%NAME%}
+ItemDisplay[(le01 OR le02 OR le03)]: %DOT-68%%TEAL%[Diluted Emotion] %NAME%{%NAME%}
+
+// Uber Pinnacle fragments (3 of a kind make the key) and The Original Scripture (Lazarus)
+ItemDisplay[(frtr OR frrt OR frde OR frvd)]: %SOUNDID-4715%%MAP-0A%%BORDER-9B%%UBER_KEYS_LEFT%%GOLD% %NAME% %UBER_KEYS_RIGHT%{%NAME%}
+ItemDisplay[orsc]: %SOUNDID-4714%%MAP-0A%%BORDER-9B%%UBER_KEYS_LEFT%%GOLD% %NAME% %UBER_KEYS_RIGHT%{%NAME%}
+
+// Sacred Orbs of a runeword (sr01-sr99): put the runeword's mods on a unique, rare or crafted item
+ItemDisplay[SACRED_ORBS]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
+
+// Catalysts (SoE 14.0): Engraver (max sockets), Corruption (always changes), Exquisite (Divine Orb)
+ItemDisplay[(enct OR coct OR exct)]: %MAP-4A%%BORDER-68%%PURPLE%• %NAME% •{%NAME%}
+
+// Eternal Coin, Desecration Orb, Eternal Orb Imprint
+ItemDisplay[(ncoi OR dsno OR etri)]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
+// Ascendancy Soulstones Box, Infernal Kiln, Profane Sigil
+ItemDisplay[(asb1 OR hffd OR lzps)]: %MAP-4A%%BORDER-68%%PURPLE% %NAME% {%NAME%}
+
+// Damnation only: Orb of Chance (unique or destroyed), Chance Shard and Exalted Shard (10 make an orb)
+ItemDisplay[oroc]: %SOUNDID-248%%DOT-68%%PURPLE%•%ORANGE%•%CORAL%   %NAME%  %CORAL%%ORANGE%•%PURPLE%•
+ItemDisplay[(oros OR exos)]: %MAP-4A%%BORDER-68%%ORANGE%• %NAME% •{%NAME%}
 
 
 //-----------------------------------------------------------------------------------
@@ -687,6 +613,6 @@ ItemDisplay[STAT206>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]%GOLD%[D]// In
 ItemDisplay[STAT360>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]// Incase you drop a piece of gear on potions only show all slammed gear
 ItemDisplay[RW FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME%// Incase you drop a piece of gear on potions only show all runeword gear
 // Hide EVERYTHING ELSE
-ItemDisplay[FILTLVL>8 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR rin OR amu OR aqv OR cqv)]:%NOTIFY-DEAD%
+ItemDisplay[FILTLVL>8 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR aqv OR cqv)]:%NOTIFY-DEAD%
 ItemDisplay[FILTLVL>10 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%
 //-----------------------------------------------------------------------------------

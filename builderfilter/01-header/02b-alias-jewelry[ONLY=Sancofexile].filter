@@ -1,0 +1,21 @@
+//-----------------------------------------------------------------------------------
+// JEWELRY BASES (Sanctuary of Exile)
+//-----------------------------------------------------------------------------------
+// Since SoE 14.0 rings and amulets drop on named bases, each with its own implicit mod,
+// and uniques / sets sit on fixed bases. rin / amu stay in the lists for older items.
+// Rings: Iron, Lazuli, Ruby, Sapphire, Topaz, Amethyst, Pearl, Prismatic, Gold, Unset,
+// Two-Stone (x3), Bloodstone, Emerald.
+Alias[RING_BASES]: (rin OR irin OR lzrg OR rbrg OR sprg OR tprg OR atrg OR plrg OR prrg OR gdrg OR utrg OR twr1 OR twr2 OR twr3 OR bstr OR emdr)
+// Amulets: Gold, Crimson, Azure, Amber, Jade, Bloodstone, Stellar, Pearlescent, Lapis, Solar.
+Alias[AMU_BASES]: (amu OR gdam OR cram OR azam OR abam OR jdam OR blam OR sllm OR pram OR lsam OR slrm)
+// Magic / rare rings and amulets keep their base name (10-Formatted_MagRare_Names): the
+// base carries an implicit mod (Prismatic all res, Pearl FCR, Bloodstone life...).
+Alias[DISP_RING_NAME]: %BASENAME%
+Alias[DISP_AMU_NAME]: %BASENAME%
+// Mythical jewel bases (SoE 14.0 replaced mjw): Pyrope, Zircon, Nephrite, Onyx.
+Alias[MYTH_JEWEL]: (mywp OR mywz OR mywn OR mywd)
+
+// SoE re-uses map stat IDs 437 (Terror), 438 (Hatred), 470 (not a map stat), 497 (Hatred Orb of
+// Currency) and 499, so the PD2 map callouts on them are off and the craft score leaves out 497.
+Alias[PD2_MAP_STATS]: FALSE
+Alias[MAP_CRAFT_SCORE]:(STAT372+STAT375)
