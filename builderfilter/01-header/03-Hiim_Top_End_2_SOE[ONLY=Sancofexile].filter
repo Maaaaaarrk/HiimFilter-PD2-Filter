@@ -613,6 +613,6 @@ ItemDisplay[STAT206>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]%GOLD%[D]// In
 ItemDisplay[STAT360>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]// Incase you drop a piece of gear on potions only show all slammed gear
 ItemDisplay[RW FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME%// Incase you drop a piece of gear on potions only show all runeword gear
 // Hide EVERYTHING ELSE
-ItemDisplay[FILTLVL>8 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR aqv OR cqv)]:%NOTIFY-DEAD%
-ItemDisplay[FILTLVL>10 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%
+ItemDisplay[FILTLVL>8 !DAMN_KEEP !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR aqv OR cqv)]:%NOTIFY-DEAD%
+ItemDisplay[FILTLVL>10 !DAMN_KEEP !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%
 //-----------------------------------------------------------------------------------
