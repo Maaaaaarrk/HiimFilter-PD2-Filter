@@ -1,7 +1,10 @@
 """Generate the unique/set star-tier aliases from builderfilter/data/unique-set-tiers.json.
 
-The JSON is the source of truth; 02-alias/05-unid-unique-set-stars[ALL].filter is a
-generated file (build.py rewrites it on every build).
+The JSON is the source of truth; 02-alias/05-unid-unique-set-stars[ALL-EXCEPT=Sancofexile].filter
+is a generated file (build.py rewrites it on every build). Sanctuary of Exile gets its own
+generated file, 05-unid-unique-set-stars[ONLY=Sancofexile].filter, from the same JSON merged with
+data/unique-set-tiers-soe.json (merge_overrides: same code and name replaces, "remove": true drops,
+anything else is added).
 
 JSON model (one entry per unique or set item):
     {"code": "7p7", "name": "Steel Pillar", "base": "War Pike",
@@ -29,7 +32,9 @@ import os
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 TIERS_JSON = os.path.join(SCRIPT_DIR, "data", "unique-set-tiers.json")
-ALIAS_FILE = os.path.join(SCRIPT_DIR, "02-alias", "05-unid-unique-set-stars[ALL].filter")
+ALIAS_FILE = os.path.join(SCRIPT_DIR, "02-alias", "05-unid-unique-set-stars[ALL-EXCEPT=Sancofexile].filter")
+SOE_JSON = os.path.join(SCRIPT_DIR, "data", "unique-set-tiers-soe.json")
+SOE_ALIAS_FILE = os.path.join(SCRIPT_DIR, "02-alias", "05-unid-unique-set-stars[ONLY=Sancofexile].filter")
 
 UNIQUE_SCALE = ["4", "3", "2", "1", "0", "no-star"]          # best -> worst
 SET_SCALE = ["4", "3", "2", "1", "0"]
@@ -101,6 +106,34 @@ def validate(data):
                     problems.append(f"{where}: {prefix}current {cur} is below its floor {flo}")
     if problems:
         raise TierError("unique-set-tiers.json:\n  " + "\n  ".join(problems))
+
+
+def merge_overrides(data, overrides):
+    """data with the override entries applied, per kind: an entry with the same code and name
+    replaces the original, "remove": true drops it, any other entry is added."""
+    merged = {}
+    for kind in ("uniques", "sets"):
+        changes = {(e["code"], e["name"]): e for e in overrides.get(kind, [])}
+        out = []
+        for e in data.get(kind, []):
+            key = (e["code"], e["name"])
+            o = changes.pop(key, None)
+            if o is None:
+                out.append(e)
+            elif not o.get("remove"):
+                out.append(o)
+        out.extend(e for e in changes.values() if not e.get("remove"))
+        merged[kind] = out
+    return merged
+
+
+def load_soe(path=TIERS_JSON, soe_path=SOE_JSON):
+    """The tiers for the Sanctuary of Exile builds: the JSON merged with its SoE overrides."""
+    with open(soe_path, encoding="utf-8") as f:
+        overrides = json.load(f)
+    data = merge_overrides(load(path), overrides)
+    validate(data)
+    return data
 
 
 def unique_code_tiers(data):
@@ -190,9 +223,7 @@ def render(data):
     return "\r\n".join(out)
 
 
-def generate(json_path=TIERS_JSON, alias_path=ALIAS_FILE):
-    """Rewrite the alias file from the JSON. Returns True if the file changed."""
-    text = render(load(json_path))
+def _write_if_changed(text, alias_path):
     old = None
     if os.path.exists(alias_path):
         with open(alias_path, encoding="utf-8", newline="") as f:
@@ -204,6 +235,16 @@ def generate(json_path=TIERS_JSON, alias_path=ALIAS_FILE):
     return True
 
 
+def generate(json_path=TIERS_JSON, alias_path=ALIAS_FILE, soe_path=SOE_JSON, soe_alias_path=SOE_ALIAS_FILE):
+    """Rewrite the alias files (all builds but SoE, and SoE) from the JSON. True if one changed."""
+    changed = _write_if_changed(render(load(json_path)), alias_path)
+    soe_text = render(load_soe(json_path, soe_path)).replace(
+        "// builderfilter/data/unique-set-tiers.json. Do not edit; change the JSON instead.",
+        "// builderfilter/data/unique-set-tiers.json merged with unique-set-tiers-soe.json (Sanctuary\r\n"
+        "// of Exile builds only). Do not edit; change the JSON instead.", 1)
+    return _write_if_changed(soe_text, soe_alias_path) or changed
+
+
 if __name__ == "__main__":
     changed = generate()
-    print(("wrote " if changed else "unchanged: ") + os.path.relpath(ALIAS_FILE))
+    print(("wrote " if changed else "unchanged: ") + os.path.relpath(ALIAS_FILE) + " and the SoE copy")

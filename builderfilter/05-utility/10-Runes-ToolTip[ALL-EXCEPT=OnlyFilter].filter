@@ -3,66 +3,12 @@
 //-----------------------------------------------------------------------------------
 
 // Estimated HR value notes
-ItemDisplay[RUNE>19]: %NAME%{%CURRENCY_TIMESTAMP%%CL%%NAME%}%CONTINUE%
 // Market Range (min - max HR on the PD2 market, outliers dropped) above the estimated values
-ItemDisplay[RUNE=20]: %NAME%{%TAN%Market Range%WHITE%: %LEM_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=21]: %NAME%{%TAN%Market Range%WHITE%: %PUL_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=22]: %NAME%{%TAN%Market Range%WHITE%: %UM_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=23]: %NAME%{%TAN%Market Range%WHITE%: %MAL_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=24]: %NAME%{%TAN%Market Range%WHITE%: %IST_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=25]: %NAME%{%TAN%Market Range%WHITE%: %GUL_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=27]: %NAME%{%TAN%Market Range%WHITE%: %OHM_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=28]: %NAME%{%TAN%Market Range%WHITE%: %LO_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=29]: %NAME%{%TAN%Market Range%WHITE%: %SUR_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=30]: %NAME%{%TAN%Market Range%WHITE%: %BER_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=31]: %NAME%{%TAN%Market Range%WHITE%: %JAH_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=32]: %NAME%{%TAN%Market Range%WHITE%: %CHAM_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=33]: %NAME%{%TAN%Market Range%WHITE%: %ZOD_MARKET_RANGE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=20]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %LEM_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %LEM_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=21]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %PUL_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %PUL_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=22]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %UM_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %UM_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=23]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %MAL_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %MAL_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=24]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %IST_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %IST_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=25]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %GUL_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %GUL_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=26]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %VEX_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %VEX_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=27]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %OHM_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %OHM_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=28]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %LO_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %LO_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=29]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %SUR_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %SUR_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=30]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %BER_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %BER_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=31]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %JAH_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %JAH_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=32]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %CHAM_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %CHAM_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=33]: %NAME%{%PURPLE%WSS %TAN%Estimated Value Each%WHITE%: %ZOD_WSS_VALUE%%CL%%TAN%HR Estimated Value Each%WHITE%: %ZOD_RUNE_VALUE%%CL%%NAME%}%CONTINUE%
 
 // Stack value formulas for runes (shown when QTY>1)
 // WSS stack value shown only when calculated stack HR value <= 5
 // Lem-Vex (WSS shown while the stack is worth 5 HR or less)
-ItemDisplay[RUNE=20 QTY>1 !$f(LEM_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%LEM_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%LEM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=20 QTY>1 $f(LEM_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%LEM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=21 QTY>1 !$f(PUL_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%PUL_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%PUL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=21 QTY>1 $f(PUL_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%PUL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=22 QTY>1 !$f(UM_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%UM_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%UM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=22 QTY>1 $f(UM_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%UM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=23 QTY>1 !$f(MAL_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%MAL_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%MAL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=23 QTY>1 $f(MAL_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%MAL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=24 QTY>1 !$f(IST_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%IST_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%IST_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=24 QTY>1 $f(IST_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%IST_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=25 QTY>1 !$f(GUL_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%GUL_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%GUL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=25 QTY>1 $f(GUL_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%GUL_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=26 QTY>1 !$f(VEX_STACK_HR>5)]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%VEX_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%VEX_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=26 QTY>1 $f(VEX_STACK_HR>5)]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%VEX_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=27 QTY>1 QTY<7]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%OHM_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%OHM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=27 QTY>6]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%OHM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=28 QTY>1 QTY<6]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%LO_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%LO_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=28 QTY>5]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%LO_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=29 QTY>1 QTY<4]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%SUR_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%SUR_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=29 QTY>3]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%SUR_STACK_HR%)%CL%%NAME%}%CONTINUE%
 // High-value runes (WSS only for smallest stacks or HR-only)
-ItemDisplay[RUNE=30 QTY>1]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%BER_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=31 QTY=2]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%JAH_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%JAH_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=31 QTY>2]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%JAH_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=32 QTY=2]: %NAME%{%PURPLE%WSS %TAN%Estimated Stack Value%WHITE%: $f(%CHAM_STACK_WSS%)%CL%%TAN%HR Estimated Stack Value%WHITE%: $f(%CHAM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=32 QTY>2]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%CHAM_STACK_HR%)%CL%%NAME%}%CONTINUE%
-ItemDisplay[RUNE=33 QTY>1]: %NAME%{%TAN%HR Estimated Stack Value%WHITE%: $f(%ZOD_STACK_HR%)%CL%%NAME%}%CONTINUE%
 // High roller
 ItemDisplay[RUNE<18 RUNE>0 FILTLVL>8 !IN_TOWN]:{%NAME%}
 ItemDisplay[RUNE<21 RUNE>0 !IN_TOWN]: %NAME%{%NAME%}

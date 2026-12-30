@@ -17,31 +17,31 @@
 // Itheraels Path - Mirrored Boots
 // Hadriels Hand - Conquest Sword
 
-ItemDisplay[UNI !ID (ram OR rar OR rbe OR 7qr OR uhn OR uth OR utc OR utb OR 7bs)]: %SOUNDID-4719%%UNI_BOSS_ITEM%
+ItemDisplay[UNI !ID (ram OR rar OR rbe OR 7qr OR uhn OR uth OR utc OR utb OR 7bs)]: %FX_UNID_GG%%UNI_BOSS_ITEM%
 
 // Overlords Helm
-ItemDisplay[UNI !ID uh9 MAPID=137]: %SOUNDID-4719%%UNI_BOSS_ITEM%
+ItemDisplay[UNI !ID uh9 MAPID=137]: %FX_UNID_GG%%UNI_BOSS_ITEM%
 
 // 4 Star Unique Callouts (non-ETH and ETH copies are tiered separately)
 //-----------------------------------------------------------------------------------
-ItemDisplay[UNI !ID !ETH 4_STAR_UNIQUE]: %SOUNDID-4719%%UNI_GG_ITEM%
-ItemDisplay[UNI !ID ETH 4_STAR_ETH_UNIQUE]: %SOUNDID-4719%%UNI_GG_ITEM%
+ItemDisplay[UNI !ID !ETH 4_STAR_UNIQUE]: %FX_UNID_GG%%UNI_GG_ITEM%
+ItemDisplay[UNI !ID ETH 4_STAR_ETH_UNIQUE]: %FX_UNID_GG%%UNI_GG_ITEM%
 
 // Jewelry
 //-----------------------------------------------------------------------------------
 // Amulet
 // Ring
-ItemDisplay[UNI !ID (amu OR rin)]: %SOUNDID-4719%%UNI_GG_ITEM%
+ItemDisplay[UNI !ID (AMU_BASES OR RING_BASES)]: %FX_UNID_GG%%UNI_GG_ITEM%
 
 // Rainbow Facet
-ItemDisplay[jew UNI !ID]: %SOUNDID-4719%%FACET_ITEM%
+ItemDisplay[jew UNI !ID]: %FX_UNID_GG%%FACET_ITEM%
 
 // 3 Star Unique Callouts
 // Filter level 1-8
 //-----------------------------------------------------------------------------------
 
-ItemDisplay[UNI !ID !ETH 3_STAR_UNIQUE]: %SOUNDID-4726%%UNI_STAR3_ITEM%
-ItemDisplay[UNI !ID ETH 3_STAR_ETH_UNIQUE]: %SOUNDID-4726%%UNI_STAR3_ITEM%
+ItemDisplay[UNI !ID !ETH 3_STAR_UNIQUE]: %FX_UNID_3STAR%%UNI_STAR3_ITEM%
+ItemDisplay[UNI !ID ETH 3_STAR_ETH_UNIQUE]: %FX_UNID_3STAR%%UNI_STAR3_ITEM%
 
 // 2 Star Unique Callouts
 // Filter level 1-7
@@ -73,13 +73,13 @@ ItemDisplay[UNI !ID LLD_UNIQUE]: %UNI_STAR1_ITEM%
 
 // 4 Star Set Callouts
 //-----------------------------------------------------------------------------------
-ItemDisplay[SET !ID 4_STAR_SET]: %SOUNDID-4719%%SET_GG_ITEM%
+ItemDisplay[SET !ID 4_STAR_SET]: %FX_UNID_GG%%SET_GG_ITEM%
 
 // Set Ring
 // Set Amulet
-ItemDisplay[SET !ID (amu OR rin)]: %SET_TIER3_ITEM%
-ItemDisplay[SET !ID amu]: %NAME%
-ItemDisplay[SET !ID rin]: %NAME%
+ItemDisplay[SET !ID (AMU_BASES OR RING_BASES)]: %SET_TIER3_ITEM%
+ItemDisplay[SET !ID AMU_BASES]: %NAME%
+ItemDisplay[SET !ID RING_BASES]: %NAME%
 
 // Only ETH
 // Immortal Kings Stone Crusher - Ogre Maul

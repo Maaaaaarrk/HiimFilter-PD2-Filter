@@ -1,0 +1,15 @@
+//-----------------------------------------------------------------------------------
+// JEWELRY BASES
+//-----------------------------------------------------------------------------------
+// Ring and amulet base codes for conditions. PD2 has one ring (rin) and one amulet (amu)
+// base; Sanctuary of Exile has many, in 02b-alias-jewelry[ONLY=Sancofexile].
+Alias[RING_BASES]: rin
+Alias[AMU_BASES]: amu
+// Name a magic / rare ring or amulet is shown under (10-Formatted_MagRare_Names).
+Alias[DISP_RING_NAME]: Ring
+Alias[DISP_AMU_NAME]: Amulet
+
+// PD2 map stat IDs. SoE re-uses STAT437/438/470/497/499 for its own map mods, so the map rules
+// that read them are gated with this flag (05-Maps-5), and the craft score drops STAT497.
+Alias[PD2_MAP_STATS]: TRUE
+Alias[MAP_CRAFT_SCORE]:(STAT372+STAT375+STAT497*100/6)
