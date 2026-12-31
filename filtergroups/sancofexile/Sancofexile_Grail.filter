@@ -9,8 +9,9 @@ ItemDisplayFilterName[]: ÿc8Extremely Strict+
 ItemDisplayFilterName[]: ÿc1High roller
 ItemDisplayFilterName[]: ÿc13 Min Mapper
 ItemDisplayFilterName[]: ÿc1No Items Out of Town
-ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated December 30th%CL%Season 14 - build 298%CL%HiimFilter - Sancofexile - Grail -}%CONTINUE%
+ItemDisplay[box]: %NAME%{Send Feedback via PD2 Discord #lootfilter%CL%Last updated December 30th%CL%Season 14 - build 299%CL%HiimFilter - Sancofexile - Grail -}%CONTINUE%
 Alias[IN_TOWN]: (MAPID=1 OR MAPID=40 OR MAPID=75 OR MAPID=103 OR MAPID=109)
+Alias[DAMN_KEEP]: FALSE
 Alias[MYTH_UNI_ONYX]: : Terror's Eye / Singularity / Shattered Eye / Emanation
 Alias[MYTH_UNI_PYROPE]: : Awakened Empower / Akarat's Rage / Tempered Flesh / Grand Spectrum / Combat Focus
 Alias[MYTH_UNI_ZIRCON]: : Awakened Enlighten / Melding / Transcendent Mind / Time Dilation / Horazon's Epiphany
@@ -56,7 +57,7 @@ ItemDisplay[STAT206>0]: %NAME%{%NAME%}
 ItemDisplay[STAT206>0 FILTLVL>10 !IN_TOWN]: %MAP-58%%NAME% %RED%%SLAMMED_TAG%%DESECRATED_TAG%{%NAME%}
 ItemDisplay[STAT360>0 FILTLVL>10 !NMAG !IN_TOWN]: %MAP-58%%NAME% %RED%%SLAMMED_TAG%{%NAME%}
 ItemDisplay[RW FILTLVL>10 !IN_TOWN]: %MAP-58%%RW_LABEL%{%NAME%}
-ItemDisplay[FILTLVL>10 (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR jew OR aqv OR aqv2 OR aqv3 OR cqv OR cqv2 OR cqv3) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%{%NAME%}
+ItemDisplay[FILTLVL>10 !DAMN_KEEP (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR jew OR aqv OR aqv2 OR aqv3 OR cqv OR cqv2 OR cqv3) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%{%NAME%}
 Alias[UBER_KEYS_LEFT]: %RED%>>  >
 Alias[UBER_KEYS_RIGHT]: %RED%<  <<
 ItemDisplay[QTY>1 SOE_CURRENCY]: %NAME% %GRAY%x%QTY%%CONTINUE%
@@ -175,8 +176,8 @@ ItemDisplay[NMAG ID (ARMOR OR WEAPON) SOCK=1 !leg CLVL>60 FILTLVL>2]:
 ItemDisplay[STAT206>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]%GOLD%[D]
 ItemDisplay[STAT360>0 FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME% %RED%[C]
 ItemDisplay[RW FILTLVL>8 !IN_TOWN]: %MAP-58%%NAME%
-ItemDisplay[FILTLVL>8 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR aqv OR cqv)]:%NOTIFY-DEAD%
-ItemDisplay[FILTLVL>10 !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%
+ItemDisplay[FILTLVL>8 !DAMN_KEEP !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED (ARMOR OR WEAPON OR cm1 OR cm2 OR cm3 OR RING_BASES OR AMU_BASES OR aqv OR cqv)]:%NOTIFY-DEAD%
+ItemDisplay[FILTLVL>10 !DAMN_KEEP !(rvl OR rvs) !IN_TOWN !SHOP !EQUIPPED]:%NOTIFY-DEAD%
 ItemDisplay[GOLD<500 ((FILTLVL=1 CLVL>79) OR FILTLVL>1) !MAPID=83]:
 ItemDisplay[GOLD<1000 ((FILTLVL=2 CLVL>79) OR FILTLVL>2) !MAPID=83]:
 ItemDisplay[GOLD<5000 ((FILTLVL~3-4 CLVL>79) OR FILTLVL>4) !MAPID=83]:
@@ -3803,7 +3804,7 @@ ItemDisplay[!SHOP FILTLVL>1 NMAG !RW ARMOR !(CHEST AND ETH)]:%NOTIFY-DEAD%{%NAME
 ItemDisplay[!SHOP FILTLVL>4 NMAG !RW (WEAPON OR ARMOR OR QUIVER)]:%NOTIFY-DEAD%{%NAME%}
 ItemDisplay[!SHOP MAG !ID !ETH FILTLVL>1 DIFF=2]:%NOTIFY-DEAD%{%NAME%}
 ItemDisplay[!SHOP MAG !ID FILTLVL>4]:%NOTIFY-DEAD%{%NAME%}
-ItemDisplay[!SHOP (ARMOR OR WEAPON) !leg DIFF=2 FILTLVL>6]:%NOTIFY-DEAD%{%NAME%}
+ItemDisplay[!SHOP (ARMOR OR WEAPON) !leg DIFF=2 FILTLVL>6 !DAMN_KEEP]:%NOTIFY-DEAD%{%NAME%}
 ItemDisplay[(FILTLVL>4 OR (FILTLVL>1 AND CLVL>79)) NMAG SOCK=1 !RW (ARMOR OR WEAPON) !ETH]:{%NAME%}
 ItemDisplay[FILTLVL>1 NMAG SOCK=1 !RW WEAPON !ETH !ELT]:{%NAME%}
 ItemDisplay[FILTLVL>4 MAG !ID !(RING_BASES OR AMU_BASES OR cm1 OR cm2 OR cm3)]:{%NAME%}
