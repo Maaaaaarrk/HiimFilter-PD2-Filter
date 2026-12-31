@@ -26,15 +26,15 @@ ItemDisplay[!ID (MAG OR RARE) ILVL>50 (9cl OR 9sp)]: %TIER-2%%CRAFT_LLD% // club
 ItemDisplay[!ID RARE ILVL>50 STAFF !ELT]: %TIER-2%%CRAFT_LLD% // staff
 ItemDisplay[!ID MAG ILVL>50 STAFF !ELT FILTLVL<3]: %TIER-2%%CRAFT_LLD% // staff
 //Id-ed
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Targe, Rondache, Crown Shield, Akaran Targe, Akaran Rondache
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) btl]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //blade talons (can shop)
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8 OR ob9)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //Sorc orbs
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (am1 OR am5 OR am6 OR ama)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //Javs
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ne1 OR ne2 OR ne3 OR ne5 OR ne4 OR ne6 OR ne7)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Nec heads
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Barb helms
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // dudu helms
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (9cl OR 9sp)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // club/cudgel
-ItemDisplay[ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) STAFF !ELT]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // staff
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (pa1 OR pa2 OR pa5 OR pa6 OR pa7)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Targe, Rondache, Crown Shield, Akaran Targe, Akaran Rondache
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) btl]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //blade talons (can shop)
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ob1 OR ob2 OR ob3 OR ob4 OR ob5 OR ob6 OR ob7 OR ob8 OR ob9)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //Sorc orbs
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (am1 OR am5 OR am6 OR ama)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} //Javs
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ne1 OR ne2 OR ne3 OR ne5 OR ne4 OR ne6 OR ne7)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Nec heads
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (ba1 OR ba2 OR ba3 OR ba4 OR ba5 OR ba6 OR ba7 OR ba8)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // Barb helms
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (dr1 OR dr2 OR dr3 OR dr4 OR dr5 OR dr6 OR dr7 OR dr8)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // dudu helms
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) (9cl OR 9sp)]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // club/cudgel
+ItemDisplay[PD2_LLD_TAGS ID !SHOP (MAG OR RARE) ILVL>50 !(STAT360>0) STAFF !ELT]: %NAME%%CONTINUE%{%GREEN%LLD Crafting Base%CL%%NAME%} // staff
 //cudgel alvl
 
 // Weapons
@@ -118,8 +118,8 @@ ItemDisplay[SET !ID lbt]: %SOUNDID-4719%%SET_GG_ITEM%
 // Shopping extra
 //-----------------------------------------------------------------------------------
 // LLD Staff
-ItemDisplay[ID SHOP (CHSK54>0) FCR>29 STAFF LVLREQ<31]: %PURPLE%* * *   LLD FCR Teleport Charges Staff [LLD]   * * *{%RED%***   %PURPLE%GG LLD FCR Teleport Charges Staff%RED%   ***} // GG Teleport charges FCR
-ItemDisplay[ID SHOP (CHSK54>0) FCR>0 STAFF LVLREQ<31]: %ORANGE%* * *   LLD FCR Teleport Charges Staff [LLD]   * * *{%RED%***   %PURPLE%LLD FCR Teleport Charges Staff%RED%   ***}  // Teleport charges FCR
+ItemDisplay[ID SHOP (CHSK54>0) FCR>29 STAFF LVLREQ<31]: %PURPLE%* * *   %DISP_LLD_TELE_STAFF% %TAG_LLD%   * * *{%RED%***   %PURPLE%GG LLD FCR Teleport Charges Staff%RED%   ***} // GG Teleport charges FCR
+ItemDisplay[ID SHOP (CHSK54>0) FCR>0 STAFF LVLREQ<31]: %ORANGE%* * *   %DISP_LLD_TELE_STAFF% %TAG_LLD%   * * *{%RED%***   %PURPLE%LLD FCR Teleport Charges Staff%RED%   ***}  // Teleport charges FCR
 ItemDisplay[ID SHOP STAFF]: {%NAME%} // Hide the rest
 // No longer possible because of automod ItemDisplay[ID (CHSK54>0) STAFF LVLREQ<31]: %GREEN%LLD FCR Teleport Charges Staff [LLD]{%GREEN%LLD Teleport Charges Staff} // Teleport charges
 //-----------------------------------------------------------------------------------
